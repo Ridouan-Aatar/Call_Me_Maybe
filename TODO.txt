@@ -1,0 +1,7 @@
+AI vs machine learning vs deep learning 
+
+Neural Network (how does it work )
+LLM vs NLP
+Transformer and self attention 
+
+tokenization , embedding , constrained decoding 
